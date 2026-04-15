@@ -1,0 +1,91 @@
+Screen {
+    background: $surface;
+}
+
+Horizontal {
+    height: 1fr;
+}
+
+#sidebar {
+    width: 28;
+    height: 100%;
+    border-right: solid $primary;
+    padding: 0 1;
+    overflow-y: auto;
+}
+
+#main-content {
+    height: 100%;
+    width: 1fr;
+}
+
+#now-playing {
+    height: auto;
+    min-height: 10;
+    max-height: 14;
+    border-bottom: solid $primary;
+    padding: 1;
+}
+
+#queue-view {
+    height: 1fr;
+    padding: 1;
+    overflow-y: auto;
+}
+
+.section-header {
+    text-style: bold;
+    color: $accent;
+    margin-bottom: 1;
+}
+
+.muted {
+    color: $text-muted;
+    text-style: italic;
+}
+
+.separator {
+    height: 1;
+}
+
+.speaker-offline {
+    color: $text-muted;
+    text-style: italic;
+}
+
+.group-coordinator {
+    text-style: bold;
+}
+
+.group-member {
+    color: $text;
+}
+
+.queue-item {
+    height: 1;
+}
+
+#speaker-listview {
+    height: auto;
+    max-height: 12;
+}
+
+#track-title {
+    text-style: bold;
+}
+
+#track-artist {
+    color: $text;
+}
+
+#track-album {
+    color: $text-muted;
+}
+
+#track-progress {
+    color: $accent;
+}
+
+#track-volume {
+    color: $text;
+}
